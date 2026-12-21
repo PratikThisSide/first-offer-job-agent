@@ -1,5 +1,5 @@
 require('esbuild').buildSync({
-  entryPoints: ['ui.jsx'],
+  entryPoints: ['src/ui/ui.jsx'],
   bundle: true,
   minify: true,
   outfile: 'dist/app.js',
