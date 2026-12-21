@@ -25,6 +25,35 @@
 
 ![Discover, match, prepare and track](assets/workflow.svg)
 
+## 🏗️ Architecture
+
+![First Offer system architecture](assets/architecture.svg)
+
+| Layer | Responsibility |
+| --- | --- |
+| 🟣 Dashboard | Configure searches, review evidence and approve actions |
+| 🔵 API | Schedule scans, score eligibility and manage persistent queues |
+| 🟢 Workers | Rehearse forms, prepare documents and handle controlled delivery |
+| 🟠 Storage | Persist job history, versions, receipts and suppression records |
+
+<details>
+<summary>How the components communicate</summary>
+
+~~~mermaid
+flowchart LR
+  UI[React dashboard] --> API[Node.js API]
+  API <--> DB[(PostgreSQL)]
+  API --> Scheduler[Scheduler]
+  Scheduler --> Sources[Employer feeds and Gmail alerts]
+  Sources --> API
+  API --> Queue[Application and outreach queue]
+  Queue --> Worker[Playwright and Gmail workers]
+  Worker --> DB
+  Worker --> External[Permitted forms and Gmail API]
+~~~
+
+</details>
+
 ## 🚀 Get started
 
 Install Docker Desktop and Node.js 24, then run
@@ -48,3 +77,4 @@ Open [**localhost:4317**](http://127.0.0.1:4317) and sign in with the key in `va
 Run `./test.ps1` for the local test suite. See the [hiring plan](PLAN.md) for priorities.
 
 > **Privacy** — Keep `vault/` private. Job alerts require Gmail authorization and subscriptions. Unsupported forms require manual review.
+
