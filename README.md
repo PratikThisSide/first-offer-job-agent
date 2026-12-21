@@ -1,20 +1,31 @@
+<div align="center">
+
 # First Offer
 
 ![First Offer](assets/banner.svg)
 
-**Your self-hosted career workspace.** Find relevant fresher roles, tailor résumés and track applications from one dashboard.
+**A private, self-hosted career workspace for your first role.**
 
-![React](https://img.shields.io/badge/React-202044?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-276749?style=flat-square&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1677C8?style=flat-square&logo=docker&logoColor=white)
+![React](https://img.shields.io/badge/React-202044?style=for-the-badge&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-276749?style=for-the-badge&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1677C0?style=for-the-badge&logo=docker&logoColor=white)
 
-## Highlights
+</div>
 
-- 🟣 **Discovery** — Scheduled employer feeds and job-alert imports.
-- 🟢 **Matching** — Custom profiles and evidence-based résumé tailoring.
-- 🔵 **Applications** — Rehearsals, approval controls and supported form delivery.
-- 🟠 **Outreach** — Gmail integration, recruiter checks and shared duplicate prevention.
-- 🔒 **Privacy** — Local storage, encrypted backups and locked-by-default delivery.
+## ✨ What makes it different
 
-## Start
+| | Feature | Why it matters |
+| :---: | --- | --- |
+| 🟣 | **Multi-résumé tailoring** | Selects relevant, verified project evidence for each role. |
+| 🔵 | **Fresher-first matching** | Filters experience, location and role requirements using saved profiles. |
+| 🟢 | **Four-board alert discovery** | Imports matching Gmail alerts from Indeed, Naukri, LinkedIn and Internshala. |
+| 🟠 | **Recruiter verification** | Checks public attribution and mail domains before outreach. |
+| 🟡 | **Shared suppression** | Prevents repeat cold outreach across both Gmail senders. |
+| 🔒 | **Controlled delivery** | Rehearses forms locally, previews submissions and keeps live channels locked on startup. |
+
+## Workflow
+
+![Discover, match, prepare and track](assets/workflow.svg)
+
+## 🚀 Get started
 
 Install Docker Desktop and Node.js 24, then run
 
@@ -22,20 +33,18 @@ Install Docker Desktop and Node.js 24, then run
 ./setup.ps1
 ~~~
 
-Open [localhost:4317](http://127.0.0.1:4317) and use the key in `vault/login`.
+Open [**localhost:4317**](http://127.0.0.1:4317) and sign in with the key in `vault/login`.
 
-## Project map
+## 📁 Explore
 
-~~~text
-src/core/       Backend services and workflows
-src/ui/         React dashboard
-public/         Browser assets
-database/       PostgreSQL schema
-tests/          Unit tests
-scripts/checks/ Integration and browser checks
-docs/           Operations guide
-~~~
+| Folder | Purpose |
+| --- | --- |
+| [src/core](src/core) | Discovery, matching, mail and application services |
+| [src/ui](src/ui) | React dashboard |
+| [database](database) | PostgreSQL schema |
+| [tests](tests) | Unit tests |
+| [docs](docs/operations.md) | Setup, backups and recovery |
 
-Run `./test.ps1` after setup. See [operations](docs/operations.md) and [hiring plan](PLAN.md) for details.
+Run `./test.ps1` for the local test suite. See the [hiring plan](PLAN.md) for priorities.
 
-Live delivery starts locked. Job alerts require Gmail authorization and existing subscriptions. Unsupported application forms require manual review.
+> **Privacy** — Keep `vault/` private. Job alerts require Gmail authorization and subscriptions. Unsupported forms require manual review.

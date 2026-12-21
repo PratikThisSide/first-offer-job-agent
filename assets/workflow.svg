@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="154" viewBox="0 0 960 154">
+<defs><linearGradient id="line"><stop stop-color="#8d6bff"/><stop offset=".5" stop-color="#45c6ba"/><stop offset="1" stop-color="#f5a66b"/></linearGradient></defs>
+<rect width="960" height="154" rx="18" fill="#211b38"/>
+<path d="M150 65H810" stroke="url(#line)" stroke-width="3" stroke-dasharray="7 5"/>
+<g font-family="Segoe UI,Arial" text-anchor="middle">
+<g transform="translate(150 65)"><circle r="27" fill="#7756d9"/><text y="7" fill="white" font-size="22" font-weight="700">01</text><text y="58" fill="#e7dcff" font-size="17">Discover</text></g>
+<g transform="translate(370 65)"><circle r="27" fill="#447fbe"/><text y="7" fill="white" font-size="22" font-weight="700">02</text><text y="58" fill="#cce6ff" font-size="17">Match</text></g>
+<g transform="translate(590 65)"><circle r="27" fill="#248b79"/><text y="7" fill="white" font-size="22" font-weight="700">03</text><text y="58" fill="#c5f9d8" font-size="17">Prepare</text></g>
+<g transform="translate(810 65)"><circle r="27" fill="#b56837"/><text y="7" fill="white" font-size="22" font-weight="700">04</text><text y="58" fill="#ffe1bd" font-size="17">Track</text></g>
+</g></svg>
