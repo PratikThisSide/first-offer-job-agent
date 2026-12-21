@@ -1,0 +1,25 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_PASSWORD_FILE: /run/secrets/db
+    secrets: [db]
+    volumes: [records:/var/lib/postgresql/data]
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres"]
+      interval: 3s
+      retries: 20
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes: ["./vault:/vault"]
+    ports: ["127.0.0.1:4317:4317"]
+    restart: unless-stopped
+secrets:
+  db:
+    file: ./vault/db
+volumes:
+  records: {}

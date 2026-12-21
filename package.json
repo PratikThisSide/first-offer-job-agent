@@ -1,0 +1,32 @@
+{
+  "name": "first-offer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "build": "node build.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@sparticuz/chromium": "^158.0.1",
+    "docx": "^9.18.0",
+    "esbuild": "^0.28.2",
+    "ipaddr.js": "^2.5.0",
+    "lucide-react": "^1.94.0",
+    "mammoth": "^1.13.1",
+    "nodemailer": "^10.6.10",
+    "parse5": "^8.1.1",
+    "pdf-parse": "^2.4.5",
+    "pg": "^8.23.1",
+    "playwright": "^1.66.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}

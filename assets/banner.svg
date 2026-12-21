@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240">
+<defs><linearGradient id="bg"><stop stop-color="#20183e"/><stop offset="1" stop-color="#6346b8"/></linearGradient><radialGradient id="p" cx=".25" cy=".2"><stop stop-color="#e4ffab"/><stop offset=".55" stop-color="#86d6a0"/><stop offset="1" stop-color="#6551ae"/></radialGradient></defs>
+<rect width="960" height="240" rx="22" fill="url(#bg)"/>
+<text x="42" y="58" fill="#c5fa88" font-family="Segoe UI,Arial" font-size="15" letter-spacing="4">PERSONAL CAREER WORKSPACE</text>
+<text x="40" y="126" fill="white" font-family="Segoe UI,Arial" font-size="64" font-weight="700">First Offer</text>
+<text x="44" y="169" fill="#e1d9ff" font-family="Segoe UI,Arial" font-size="21">Discover · Prepare · Track</text>
+<g transform="translate(740 120) rotate(-22)" fill="none" stroke="#e2dcff" opacity=".8"><ellipse rx="145" ry="48"/><ellipse rx="125" ry="39"/></g>
+<circle cx="740" cy="120" r="70" fill="url(#p)"/>
+<circle cx="860" cy="72" r="8" fill="#ffbc8a"/>
+</svg>
